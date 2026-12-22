@@ -19,10 +19,10 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Microcontroladores y sensores',
+      tema: 'Prácticas regenerativas en los servicios turísticos',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la apropiación de los conocimientos relacionados con las características y procesos operativos de los servicios turísticos, los fundamentos y dimensiones de las prácticas regenerativas, la aplicación de lineamientos normativos y técnicos, la gestión regenerativa, la participación de actores territoriales y los mecanismos de seguimiento, evaluación y mejora de las acciones implementadas.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -30,477 +30,748 @@ export default {
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            '¿Cuál de las siguientes características permite comprender la relación entre los servicios turísticos y el territorio?',
           imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto:
+                'La organización de servicios a partir de criterios exclusivamente comerciales.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
+                'La prestación de actividades independientes de las condiciones territoriales.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
+              texto:
+                'La interacción entre procesos turísticos, recursos, comunidades y condiciones locales.',
+              esCorrecta: true,
             },
             {
               id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
+              texto:
+                'La concentración de decisiones operativas en los establecimientos turísticos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
+          mensaje_correcto:
+            'Se evidencia comprensión de los servicios turísticos como actividades vinculadas con las características ambientales, socioculturales y económicas del territorio, cuyas relaciones deben considerarse en la estructuración de prácticas regenerativas.',
           mensaje_incorrecto:
-            'Lo sentimos, su respuesta no es la correcta. <em>Board</em> del <em>software</em> EAGLE.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué caracteriza la simultaneidad en la prestación de los servicios turísticos?',
+          imagen: '@/assets/actividad/imagen2.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
+              texto:
+                'La prestación y el consumo del servicio ocurren al mismo tiempo, mediante la interacción entre el personal y los visitantes.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Auto</em>',
+              texto:
+                'Los bienes se producen de manera anticipada y se destinan exclusivamente al almacenamiento comercial.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Text</em>',
-              esCorrecta: true,
+              texto:
+                'Los servicios se prestan independientemente de las expectativas y necesidades de los visitantes.',
+              esCorrecta: false,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto:
+                'Los procedimientos utilizados son idénticos en todos los territorios y modalidades turísticas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la apropiación de las características de los servicios turísticos, especialmente la interacción entre prestadores y visitantes, que influye en la calidad de la experiencia y en la organización de los procesos operativos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: '@/assets/actividad/imagen1.png',
+          texto:
+            '¿Cuál es la secuencia correspondiente a los procesos operativos básicos de un servicio turístico?',
+          imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
+              texto:
+                'Promoción, comercialización, ampliación, contratación y distribución.',
               esCorrecta: false,
             },
             {
               id: 'b',
               texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+                'Diagnóstico, certificación, publicidad, posicionamiento y expansión.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto:
+                'Contratación, facturación, promoción, distribución y comercialización.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
+              texto:
+                'Planificación, preparación, prestación, cierre, evaluación y mejora.',
               esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se demuestra identificación de las etapas operativas que permiten organizar la prestación de servicios turísticos, desde la definición inicial de actividades hasta la revisión de resultados y la incorporación de mejoras.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen1.png',
+            '¿Qué elemento caracteriza una práctica regenerativa aplicada a los servicios turísticos?',
+          imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
+              texto:
+                'La aplicación de medidas ambientales sin considerar las relaciones territoriales.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: '<em>Board</em>',
+              texto:
+                'La contribución al fortalecimiento de capacidades ambientales, socioculturales y económicas.',
               esCorrecta: true,
             },
             {
+              id: 'c',
+              texto:
+                'La incorporación de actividades promocionales orientadas a incrementar el número de visitantes.',
+              esCorrecta: false,
+            },
+            {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto:
+                'La ejecución de acciones aisladas sin seguimiento ni participación de los actores territoriales.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia comprensión del enfoque regenerativo como una orientación de gestión que busca fortalecer las capacidades y relaciones del territorio mediante acciones contextualizadas, articuladas y susceptibles de seguimiento.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+          texto:
+            '¿Cuál de las siguientes acciones corresponde principalmente a la dimensión sociocultural de las prácticas regenerativas?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
               texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
+                'La instalación de dispositivos para reducir el consumo de agua.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
+              texto:
+                'La sustitución de equipos para mejorar la eficiencia energética.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
-              esCorrecta: false,
+              texto:
+                'La participación de portadores de saberes locales en experiencias turísticas.',
+              esCorrecta: true,
             },
             {
               id: 'd',
               texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+                'La actualización de registros para controlar los costos operativos.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la apropiación de la dimensión sociocultural de la regeneración turística, relacionada con la valoración de los saberes locales, la continuidad de las prácticas culturales y la participación de las comunidades.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 6,
           texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué criterio permite establecer la pertinencia de una práctica regenerativa en un servicio turístico?',
+          imagen: '@/assets/actividad/imagen6.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
+              texto:
+                'Su correspondencia con las necesidades, capacidades y potencialidades del territorio.',
               esCorrecta: true,
             },
             {
+              id: 'b',
+              texto:
+                'Su semejanza con las actividades implementadas en otros destinos turísticos.',
+              esCorrecta: false,
+            },
+            {
               id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
+              texto:
+                'Su potencial para incrementar la promoción comercial del establecimiento.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Seleccionar y editar capas.',
+              texto:
+                'Su facilidad de ejecución sin considerar a los actores involucrados.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se demuestra comprensión de la pertinencia territorial como criterio para seleccionar prácticas regenerativas que respondan a necesidades identificadas y puedan desarrollarse de acuerdo con las condiciones y capacidades del servicio turístico.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 7,
           texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Cuál es la función principal de los lineamientos técnicos de sostenibilidad aplicables a los servicios turísticos?',
+          imagen: '@/assets/actividad/imagen7.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
+              texto:
+                'Sustituir los procesos de planificación y evaluación de las empresas turísticas.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
+              texto:
+                'Determinar las preferencias comerciales de los visitantes en cada destino.',
+              esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
+              texto:
+                'Establecer una misma modalidad de prestación para todos los servicios.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
+              texto:
+                'Establecer requisitos y orientar procedimientos para la gestión de la sostenibilidad turística.',
+              esCorrecta: true,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia identificación de la función de los lineamientos técnicos como referentes para organizar procesos, verificar requisitos y orientar la gestión de la sostenibilidad según las características de los servicios turísticos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 8,
           texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: '@/assets/actividad/imagen2.png',
+            '¿Qué aspecto debe considerarse al aplicar disposiciones normativas y lineamientos técnicos a un servicio turístico?',
+          imagen: '@/assets/actividad/imagen8.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
+              texto:
+                'La adopción de procedimientos uniformes para todas las modalidades turísticas.',
               esCorrecta: false,
             },
             {
+              id: 'b',
+              texto:
+                'La identificación de requisitos aplicables según el tipo de servicio y sus actividades.',
+              esCorrecta: true,
+            },
+            {
               id: 'c',
-              texto: 'tStop',
+              texto:
+                'La utilización exclusiva de criterios comerciales para organizar las operaciones.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'bValues',
+              texto:
+                'La sustitución de obligaciones legales por compromisos voluntarios de sostenibilidad.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la comprensión de la aplicación normativa diferenciada, considerando que los requisitos de calidad, seguridad y sostenibilidad deben identificarse según la naturaleza y las condiciones de operación de cada servicio turístico.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 9,
           texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál de las siguientes acciones corresponde a la gestión ambiental de un establecimiento de alojamiento turístico?',
+          imagen: '@/assets/actividad/imagen9.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'La ampliación de la capacidad instalada sin evaluar el consumo de recursos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'La organización de campañas comerciales para aumentar la ocupación hotelera.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'El seguimiento del consumo de agua y energía, así como la generación de residuos.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto:
+                'La modificación de tarifas sin revisar las condiciones ambientales del servicio.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se demuestra identificación de medidas de gestión ambiental relacionadas con el uso de recursos y la generación de residuos, que proporcionan información para prevenir impactos y establecer oportunidades de mejora.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 10,
           texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Qué relación existe entre la calidad del servicio y la gestión regenerativa?',
+          imagen: '@/assets/actividad/imagen10.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto:
+                'La calidad depende exclusivamente de la presentación comercial del servicio.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'La gestión regenerativa reemplaza los procedimientos de atención al visitante.',
               esCorrecta: false,
             },
+            {
+              id: 'c',
+              texto:
+                'La calidad se limita al cumplimiento de las expectativas económicas del prestador.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La calidad integra procesos de atención y mejora coherentes con el contexto territorial.',
+              esCorrecta: true,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia comprensión de la relación entre calidad y gestión regenerativa, reconociendo que la prestación adecuada del servicio puede articularse con el respeto por las condiciones territoriales y la mejora de los procesos operativos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 11,
           texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: '@/assets/actividad/imagen3.png',
+            '¿Cuál es el propósito de establecer objetivos en la gestión regenerativa de los servicios turísticos?',
+          imagen: '@/assets/actividad/imagen1.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
+              texto:
+                'Orientar las acciones hacia resultados definidos y relacionados con necesidades territoriales.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto:
+                'Determinar exclusivamente las metas comerciales de crecimiento del establecimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Sustituir los mecanismos de participación durante la implementación de actividades.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Establecer compromisos generales sin indicadores ni posibilidades de seguimiento.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la apropiación de la función de los objetivos como referentes para orientar las prácticas regenerativas, definir resultados esperados y facilitar su posterior seguimiento y evaluación.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
+            '¿Qué información debe incluirse al organizar una práctica regenerativa para su implementación?',
+          imagen: '@/assets/actividad/imagen2.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Únicamente la descripción de los atractivos turísticos disponibles.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Las acciones previstas, los responsables, los recursos y los tiempos de ejecución.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Exclusivamente los medios publicitarios para comunicar la iniciativa.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Las preferencias comerciales sin identificar condiciones operativas.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se demuestra identificación de los elementos básicos de la gestión regenerativa, cuya articulación permite organizar actividades, asignar responsabilidades y establecer condiciones para su implementación.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
+        },
+        {
+          id: 13,
+          texto:
+            '¿Qué criterios deben considerarse para priorizar prácticas regenerativas cuando los recursos disponibles son limitados?',
           imagen: '@/assets/actividad/imagen3.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
+              texto:
+                'La preferencia individual del responsable comercial del establecimiento.',
+              esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'La facilidad para promocionar acciones sin comprobar su contribución territorial.',
               esCorrecta: false,
             },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 13,
-          texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
-          barajarRespuestas: true,
-          opciones: [
             {
-              id: 'a',
-              texto: 'Verdadero',
+              id: 'c',
+              texto:
+                'La selección de actividades similares a las realizadas por otros prestadores.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La valoración de necesidades territoriales, la contribución esperada, la viabilidad y los recursos.',
               esCorrecta: true,
             },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia comprensión de la priorización como un proceso de valoración que permite seleccionar prácticas regenerativas considerando su pertinencia, contribución esperada y posibilidades reales de implementación.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            '¿Cuál de las siguientes situaciones representa una aplicación de la gestión participativa en turismo regenerativo?',
           imagen: '@/assets/actividad/imagen4.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'La definición de actividades exclusivamente por parte de operadores externos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'La comunicación de decisiones una vez finalizada su implementación.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La concertación de acciones entre prestadores, comunidades y actores institucionales.',
               esCorrecta: true,
             },
+            {
+              id: 'd',
+              texto:
+                'La contratación de servicios locales sin establecer espacios de participación.',
+              esCorrecta: false,
+            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se reconoce la apropiación de la gestión participativa como un proceso de diálogo y concertación que incorpora a diferentes actores territoriales en la construcción de acuerdos y decisiones relacionadas con las prácticas regenerativas.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: '@/assets/actividad/imagen4.png',
+            '¿Qué finalidad tiene el reconocimiento de saberes locales en la estructuración de prácticas regenerativas?',
+          imagen: '@/assets/actividad/imagen5.png',
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto:
+                'Incorporar conocimientos territoriales mediante el diálogo y la participación de sus portadores.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto:
+                'Transformar todas las manifestaciones culturales en productos comerciales estandarizados.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Sustituir los conocimientos comunitarios por procedimientos externos de operación turística.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Utilizar prácticas tradicionales sin establecer acuerdos con las comunidades involucradas.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se demuestra comprensión de la importancia de los saberes locales para reconocer experiencias, conocimientos y prácticas territoriales que pueden contribuir a la estructuración de iniciativas regenerativas culturalmente pertinentes.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué elemento debe considerarse en la construcción de acuerdos participativos para implementar prácticas regenerativas?',
+          imagen: '@/assets/actividad/imagen6.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'La asignación informal de compromisos sin mecanismos de seguimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'La definición concertada de responsabilidades, actividades y compromisos verificables.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'La concentración de decisiones en un único actor sin participación territorial.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La formulación de compromisos generales independientes de los recursos disponibles.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia identificación de los acuerdos participativos como instrumentos para establecer compromisos, distribuir responsabilidades y facilitar la coordinación y el seguimiento de las acciones concertadas.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Cuál es la función de los indicadores en el seguimiento de las prácticas regenerativas?',
+          imagen: '@/assets/actividad/imagen7.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Reemplazar las evidencias documentales de las actividades ejecutadas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Establecer resultados favorables sin realizar mediciones periódicas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Determinar exclusivamente el nivel de satisfacción de los visitantes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Medir avances y resultados relacionados con los objetivos establecidos.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se reconoce la comprensión de los indicadores como herramientas que permiten recopilar información cualitativa o cuantitativa, verificar avances y valorar los resultados de las prácticas regenerativas.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
+        },
+        {
+          id: 18,
+          texto:
+            '¿Qué característica debe cumplir una meta asociada con una práctica regenerativa?',
+          imagen: '@/assets/actividad/imagen8.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Expresar una intención general sin establecer condiciones de cumplimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Formular un resultado independiente de los indicadores definidos.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Establecer un resultado verificable dentro de un periodo determinado.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto:
+                'Describir actividades sin considerar las condiciones iniciales del servicio.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se demuestra identificación de las metas como resultados esperados que deben formularse de manera verificable y relacionarse con indicadores, plazos y condiciones de referencia para facilitar su evaluación.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
+        },
+        {
+          id: 19,
+          texto:
+            '¿Cuál de los siguientes elementos corresponde a una evidencia de verificación de una práctica regenerativa?',
+          imagen: '@/assets/actividad/imagen9.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'El registro de actividades realizadas y sus resultados documentados.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto:
+                'La intención de desarrollar actividades durante el siguiente periodo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'La descripción general de los beneficios esperados sin información registrada.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'La percepción individual sobre el cumplimiento de los compromisos establecidos.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia comprensión de las evidencias de verificación como registros y documentos que permiten respaldar la ejecución de actividades y contrastar los resultados obtenidos con los compromisos y metas establecidos.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
+        },
+        {
+          id: 20,
+          texto:
+            '¿Cuál es la secuencia correspondiente al ciclo de seguimiento y mejora de las prácticas regenerativas?',
+          imagen: '@/assets/actividad/imagen10.png',
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto:
+                'Promocionar, comercializar, ampliar los servicios y aumentar el número de visitantes.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto:
+                'Planificar, implementar, verificar resultados y ajustar acciones.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto:
+                'Diagnosticar, contratar proveedores, establecer precios y promocionar.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Registrar actividades, distribuir servicios, facturar y cerrar operaciones.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se reconoce la apropiación del ciclo de mejora continua aplicado a las prácticas regenerativas, mediante la planificación de acciones, su implementación, la verificación de resultados y la incorporación de ajustes orientados al fortalecimiento de la gestión.',
+          mensaje_incorrecto:
+            'Se recomienda revisar nuevamente los contenidos del componente formativo para fortalecer la comprensión de los conceptos abordados.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha superado la actividad y demuestra apropiación de los contenidos abordados en el componente formativo.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
-    },
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: '@/assets/actividad/imagen1.png',
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
+        'Se recomienda revisar nuevamente los contenidos del componente formativo.',
     },
   }),
 }

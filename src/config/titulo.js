@@ -1,1 +1,1 @@
-module.exports = 'Ecored Base PKG'
+module.exports = 'Prácticas regenerativas en los servicios turísticos'
