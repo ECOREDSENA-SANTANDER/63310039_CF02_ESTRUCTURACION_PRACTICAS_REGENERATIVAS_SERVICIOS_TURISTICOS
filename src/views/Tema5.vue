@@ -5,28 +5,26 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 5
-      h1 
+      h1 Gestión participativa para la regeneración turística
       
     separador
-    #t_1_1.titulo-segundo.mb-5
-      h2 
+    #t_5_1.titulo-segundo.mb-5
+      h2 5.1 Actores territoriales vinculados con la regeneración turística
     separador
-    #t_1_2.titulo-segundo.mb-5
-      h2 
+    #t_5_2.titulo-segundo.mb-5
+      h2 5.2 Reconocimiento de saberes locales
     separador
-    #t_1_3.titulo-segundo.mb-5
-      h2 
+    #t_5_3.titulo-segundo.mb-5
+      h2 5.3 Estrategias de participación para la regeneración turística
     separador
-    #t_1_4.titulo-segundo.mb-5
-      h2 
-    separador
-    #t_1_5.titulo-segundo.mb-5
-      h2 
-    separador
-    #t_1_6.titulo-segundo.mb-5
-      h2 
+    #t_5_4.titulo-segundo.mb-5
+      h2 5.4 Coordinación y articulación institucional
 
 
+
+    .tit.mb-5(data-aos="fade-left")
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 
 
 </template>
 

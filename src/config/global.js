@@ -22,85 +22,93 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo:
-          'El diálogo social y la transformación constructiva del conflicto',
+        titulo: 'Servicios turísticos y su relación con el territorio',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo:
-              'Conflicto sociolaboral: comprensión y lectura del contexto',
+            titulo: 'Tipologías de servicios turísticos',
             hash: 't_1_1',
           },
           {
             numero: '1.2',
-            titulo: 'Subtema 1',
+            titulo: 'Características de los servicios turísticos',
             hash: 't_1_2',
           },
           {
             numero: '1.3',
-            titulo: 'Subtema 1',
+            titulo: 'Componentes de los servicios turísticos',
             hash: 't_1_3',
           },
           {
             numero: '1.4',
-            titulo: 'Subtema 1',
+            titulo: 'Procesos operativos de los servicios turísticos',
             hash: 't_1_4',
+          },
+          {
+            numero: '1.5',
+            titulo:
+              'Recursos utilizados en la prestación de servicios turísticos',
+            hash: 't_1_5',
+          },
+          {
+            numero: '1.6',
+            titulo: 'Relación entre los servicios turísticos y el territorio',
+            hash: 't_1_6',
           },
         ],
       },
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo:
+          'Fundamentos de las prácticas regenerativas en los servicios turísticos',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '2.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Tipologías de prácticas regenerativas en los servicios turísticos',
             hash: 't_2_1',
           },
           {
             numero: '2.2',
-            titulo: 'Subtema 1',
+            titulo: 'Pertinencia de las prácticas regenerativas',
             hash: 't_2_2',
           },
           {
             numero: '2.3',
-            titulo: 'Subtema 1',
+            titulo:
+              'Dimensiones de las prácticas regenerativas en los servicios turísticos',
             hash: 't_2_3',
-          },
-          {
-            numero: '2.4',
-            titulo: 'Subtema 1',
-            hash: 't_2_4',
           },
         ],
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo:
+          'Normativa y lineamientos técnicos aplicables a los servicios turísticos',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '3.1',
-            titulo: 'Subtema 1',
+            titulo: 'Sostenibilidad turística y lineamientos técnicos',
             hash: 't_3_1',
           },
           {
             numero: '3.2',
-            titulo: 'Subtema 1',
+            titulo: 'Gestión ambiental aplicada a los servicios turísticos',
             hash: 't_3_2',
           },
           {
             numero: '3.3',
-            titulo: 'Subtema 1',
+            titulo: 'Calidad en la prestación de servicios turísticos',
             hash: 't_3_3',
           },
           {
             numero: '3.4',
-            titulo: 'Subtema 1',
+            titulo: 'Seguridad en los servicios turísticos',
             hash: 't_3_4',
           },
         ],
@@ -108,55 +116,67 @@ export default {
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: '',
+        titulo: 'Gestión regenerativa en los servicios turísticos',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '4.1',
-            titulo: 'Subtema 1',
+            titulo: 'Objetivos de la gestión regenerativa',
             hash: 't_4_1',
           },
           {
             numero: '4.2',
-            titulo: 'Subtema 1',
+            titulo: 'Acciones de gestión regenerativa',
             hash: 't_4_2',
           },
           {
             numero: '4.3',
-            titulo: 'Subtema 1',
+            titulo: 'Responsables de la gestión regenerativa',
             hash: 't_4_3',
           },
           {
             numero: '4.4',
-            titulo: 'Subtema 1',
+            titulo: 'Recursos para la gestión regenerativa',
             hash: 't_4_4',
+          },
+          {
+            numero: '4.5',
+            titulo: 'Temporalidad de las prácticas regenerativas',
+            hash: 't_4_5',
+          },
+          {
+            numero: '4.6',
+            titulo: 'Criterios de priorización de prácticas regenerativas',
+            hash: 't_4_6',
           },
         ],
       },
       {
         nombreRuta: 'tema5',
         numero: '5',
-        titulo: '',
+        titulo: 'Gestión participativa para la regeneración turística',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '5.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Actores territoriales vinculados con la regeneración turística',
             hash: 't_5_1',
           },
           {
             numero: '5.2',
-            titulo: 'Subtema 1',
+            titulo: 'Reconocimiento de saberes locales',
             hash: 't_5_2',
           },
           {
             numero: '5.3',
-            titulo: 'Subtema 1',
+            titulo:
+              'Estrategias de participación para la regeneración turística',
             hash: 't_5_3',
           },
           {
             numero: '5.4',
-            titulo: 'Subtema 1',
+            titulo: 'Coordinación y articulación institucional',
             hash: 't_5_4',
           },
         ],
@@ -164,27 +184,28 @@ export default {
       {
         nombreRuta: 'tema6',
         numero: '6',
-        titulo: '',
+        titulo: 'Seguimiento y mejora de las prácticas regenerativas',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '6.1',
-            titulo: 'Subtema 1',
+            titulo:
+              'Indicadores para el seguimiento de prácticas regenerativas',
             hash: 't_6_1',
           },
           {
             numero: '6.2',
-            titulo: 'Subtema 1',
+            titulo: 'Metas para las prácticas regenerativas',
             hash: 't_6_2',
           },
           {
             numero: '6.3',
-            titulo: 'Subtema 1',
+            titulo: 'Evidencias y medios de verificación',
             hash: 't_6_3',
           },
           {
             numero: '6.4',
-            titulo: 'Subtema 1',
+            titulo: 'Instrumentos de registro y seguimiento',
             hash: 't_6_4',
           },
         ],
