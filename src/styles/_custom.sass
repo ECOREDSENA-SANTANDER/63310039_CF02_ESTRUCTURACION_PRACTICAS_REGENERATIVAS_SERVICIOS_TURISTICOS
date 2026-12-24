@@ -125,8 +125,8 @@ figcaption
 .bg6
   background-color: #BCE5FF
 
-
-
+.bg7
+  background-color: #FDD8A6
 
 
 
@@ -169,6 +169,12 @@ figcaption
   background-color: #FFF5E8
   &:before 
     background-color: #FB9E22
+
+.cajon.color-ace
+  background-color: #EAFAEC
+  &:before 
+    background-color: #35CB44
+
 
 .tarjeta.color-b
   background-color: #35CB44
@@ -217,7 +223,19 @@ figcaption
     border-radius: 100px
     background-color: #35CB44
 
-
+.tarjeta-audio 
+  border: 3px solid
+.tarjeta-audio.color-acento-botones .tarjeta-audio__texto 
+  color: black
+.fst-italic 
+  font-style: normal !important
+.tarjeta.color-secundario i
+  color: #000
+.tarjeta-audio.color-acento-botones .tarjeta-audio__texto
+  color: black
+  font-style: normal !important
+.tarjeta.color-secundario * 
+  color: #000
 
 
 
@@ -282,3 +300,13 @@ figcaption
       width: 38%
     th:nth-child(3)
       width: 42%
+
+  &.tab7,
+  &.tab10,
+  &.tab14
+    th:nth-child(1)
+      width: 15%
+    th:nth-child(2)
+      width: 40%
+    th:nth-child(3)
+      width: 45%

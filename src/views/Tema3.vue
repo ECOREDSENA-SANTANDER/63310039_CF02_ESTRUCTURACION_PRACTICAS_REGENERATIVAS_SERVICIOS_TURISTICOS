@@ -13,7 +13,7 @@
       .col(data-aos="fade-left")
         .bg6.h-100.p-4.cen
           img.img-t.mb-4.mx-lg-2(src='@/assets/curso/tema3/2.svg')
-          p.mb-4.mx-lg-2 La prestación de servicios turísticos requiere considerar la normativa vigente y los lineamientos técnicos que orientan su gestión sostenible y ambiental. Estos instrumentos establecen criterios para el uso responsable de los recursos, la protección del entorno y la incorporación de prácticas que contribuyan al bienestar de las comunidades y al desarrollo del territorio.
+          p.mb-0.mx-lg-2 La prestación de servicios turísticos requiere considerar la normativa vigente y los lineamientos técnicos que orientan su gestión sostenible y ambiental. Estos instrumentos establecen criterios para el uso responsable de los recursos, la protección del entorno y la incorporación de prácticas que contribuyan al bienestar de las comunidades y al desarrollo del territorio.
 
 
     separador

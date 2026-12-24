@@ -136,7 +136,7 @@
             .p-4
               h4.mt-3 Interdependencia
               p.mb-0 La experiencia turística depende de la articulación entre diferentes servicios, actores, infraestructuras y condiciones del destino.
-      .col-md-6.col-lg-4.mb-lg-0.mb-md-0.mb-4
+      .col-md-6.col-lg-4.mb-lg-0.mb-md-0.mb-0
         .tarjeta-avatar
           img(src='@/assets/curso/tema1/11.svg' alt='')
           .tarjeta.color-b.text-center
@@ -276,7 +276,7 @@
       .col-lg-8
         p.mb-4 Los servicios turísticos mantienen relaciones permanentes con el territorio donde se desarrollan, debido a que utilizan recursos, requieren infraestructura, generan actividades económicas e interactúan con comunidades, instituciones y ecosistemas.
         p.mb-4 Estas relaciones pueden producir efectos positivos o negativos, dependiendo de las características del servicio, la intensidad de uso, las decisiones operativas y las condiciones territoriales.
-        .bg1.p-5
+        .bg1.p-lg-5.p-4
           p.mb-0.mt-lg-2.mb-lg-2 Comprender estas interacciones permite reconocer oportunidades para fortalecer las capacidades ecológicas, socioculturales y económicas del lugar, mediante prácticas articuladas con las necesidades y potencialidades identificadas.
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema1/16.png')

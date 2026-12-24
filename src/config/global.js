@@ -179,6 +179,12 @@ export default {
             titulo: 'Coordinación y articulación institucional',
             hash: 't_5_4',
           },
+          {
+            numero: '5.5',
+            titulo:
+              'Integración de la gestión participativa en los servicios turísticos',
+            hash: 't_5_5',
+          },
         ],
       },
       {
